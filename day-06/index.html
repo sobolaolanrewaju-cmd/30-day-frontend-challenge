@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <form action="#" method="post">
+    <fieldset>
+        <legend>STUDENTS DETAILS</legend>
+
+        <label for="full-name">Full-name:</label>
+        <input type="text" id="full-name" name="full-name" required placeholder="Samuel Oladele Sobola">
+        
+        <label for="e-mail">E-mail:</label>
+        <input type="email" id="e-mail" name="e-mail" required placeholder="dee1@mail.com">
+    </fieldset>
+
+    <fieldset>
+        <legend>BIODATA</legend>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required placeholder="Abcd123#">
+        
+        <label>
+           <button>
+              <input type="radio" name="gender" value="male">Male
+              <input type="radio" name="gender" value="female">Female
+              <input type="radio" name="gender" value="others">Others
+           </button>
+        </label> 
+    </fieldset>
+
+    <fieldset>
+        <legend>Courses and Areas of Interest</legend>
+        <label for="course">Choose a Course</label>
+        <select id="course" name="course">
+            <option value="select">
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JAVA SCRIPT">JAVA SCRIPT</option>
+            </option>
+        </select>
+
+        <P>Select your Interest</P>
+        <label>
+            <input type="checkbox" name="Interest" value="Frontend">Frontend
+            <input type="checkbox" name="Interest" value="Backend">Backend
+            <input type="checkbox" name="Interest" value="Fullstack">Fullstack
+        </label>
+
+    </fieldset>
+
+        <p>
+
+            <label for="message">Additional Message/Information</label>
+             <br>
+                <textarea id="Message" name="message" rows="10" cols="50" placeholder="Drop your message here"></textarea>
+        </p>
+
+    <p><button type="reset">Reset</button></p>
+    
+    <p><button type="submit">Submit</button></p>
+   </form>
+</body>
+</html>
